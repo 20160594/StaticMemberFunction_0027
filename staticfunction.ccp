@@ -26,3 +26,6 @@ public:
         setID();
     }
 };
+
+//pendefinisial prosedur - prosedur diluar class
+void 
