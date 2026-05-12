@@ -31,3 +31,5 @@ public:
 void Mahasiswa::setID() {
     id = ++nim;
 }
+
+void Mahasiswa::printAll() {
