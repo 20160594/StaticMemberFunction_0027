@@ -40,4 +40,4 @@ void Mahasiswa::printAll() {
 
 int main() {
     //pembuatan object dan pemberian nilai
-    
+    Mahasiswa mhs1("Sri Dadi");
